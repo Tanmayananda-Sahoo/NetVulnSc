@@ -26,11 +26,6 @@ This project is being built incrementally, stage by stage:
 - [x] Stage 4: CVE lookup (`cve_lookup.py`)
 - [x] Stage 5: Severity ranking (`severity.py`)
 - [x] Stage 6: Report generation (`report.py`)
-- [ ] Stage 3: Service & version detection
-- [ ] Stage 4: CVE lookup
-- [ ] Stage 5: Severity ranking
-- [ ] Stage 6: Report generation
-- [ ] Stage 7: CLI wrapper
 
 ## Setup
 
