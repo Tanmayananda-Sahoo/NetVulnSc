@@ -1,0 +1,30 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python bytecode / cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Scan output -- reports can contain sensitive info about scanned
+# networks (IPs, open ports, software versions, CVE matches).
+# Keep the folder in git, but not its generated contents.
+reports/*.json
+reports/*.html
+reports/cve_cache.json
+!reports/.gitkeep
+
+# Secrets -- never commit API keys
+.env
+*.env
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+
+# OS junk
+.DS_Store
+Thumbs.db
