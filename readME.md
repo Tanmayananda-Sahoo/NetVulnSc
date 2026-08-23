@@ -16,16 +16,6 @@ no damage is caused. Use this against your own lab environment, your own
 home network, or systems covered by a signed pentest engagement /
 bug bounty scope only.
 
-## Status
-
-This project is being built incrementally, stage by stage:
-
-- [x] Stage 1: Host discovery (`host_discovery.py`)
-- [x] Stage 2: Port scanning (`port_scanner.py`)
-- [x] Stage 3: Service & version detection (`service_detection.py`)
-- [x] Stage 4: CVE lookup (`cve_lookup.py`)
-- [x] Stage 5: Severity ranking (`severity.py`)
-- [x] Stage 6: Report generation (`report.py`)
 
 ## Setup
 
